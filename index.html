@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Postly — Posts Viewer</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><header class="topbar"><a class="brand" href="#"><b>P</b> postly<span>.</span></a><div class="api"><i></i> JSONPlaceholder API</div></header>
+<main class="wrap"><section class="hero"><small>— YOUR DAILY FEED</small><h1>Ideas worth<br><em>opening.</em></h1><p>Explore the latest posts. Select any story to discover what people are saying in the comments.</p><div class="meta"><strong id="post-count">—</strong> POSTS <span></span> LIVE API DATA</div></section>
+<section class="layout"><div class="panel"><div class="heading"><div><small>THE COLLECTION</small><h2>Recent posts</h2></div><label>01 — FEED</label></div>
+<div id="posts-loading" class="loading"><i class="spinner"></i> Loading stories...</div><div id="posts-error" class="error" hidden><b>We couldn't load the posts.</b><p>Check your internet connection and try again.</p><button id="retry-posts">Try again ↻</button></div><div id="posts-list"></div></div>
+<aside class="panel side"><div class="heading"><div><small>JOIN THE CONVERSATION</small></div><label>02 — COMMENTS</label></div>
+<div id="comments-empty" class="empty"><div class="bubbles">···</div><small>SELECT A STORY</small><h2>Every post has<br>a conversation.</h2><p>Choose a post from the feed to read its comments here.</p></div>
+<div id="comments-loading" class="loading" hidden><i class="spinner"></i> Loading comments...</div>
+<div id="comments-error" class="error" hidden><b>Comments couldn't load.</b><p>Let's give it another try.</p><button id="retry-comments">Retry ↻</button></div>
+<div id="comments-content" hidden><div class="selected"><small>YOU'RE READING</small><h3 id="selected-title"></h3><p id="selected-excerpt"></p></div><div class="comment-title"><h3>Comments</h3><b id="comment-count">0</b></div><div id="comments-list"></div></div>
+</aside></section><footer>POSTLY • A JAVASCRIPT ASYNC PROJECT <span>POWERED BY JSONPLACEHOLDER</span></footer></main></body></html>
